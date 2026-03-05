@@ -12,12 +12,11 @@ I am a student of Integrated BSc in Information Technology and Artificial Intell
 
 ## Tools I Use
 
-* Python, SQL, C++, JavaScript
+* Python, SQL, C++, JavaScript, MongoDB
 * Pandas, NumPy, Scikit-learn, TensorFlow, Keras
 * Matplotlib, Seaborn, Power BI, Tableau
-* MongoDB
 
 ## How to Reach Me
 
-* Email: [your-email@example.com](mailto:your-email@example.com)
-* LinkedIn: your-linkedin-profile
+* Email: irdgvaiiy@gmail.com
+* LinkedIn: https://www.linkedin.com/in/viragumraniya/
